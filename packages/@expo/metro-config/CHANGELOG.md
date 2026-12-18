@@ -1,5 +1,14 @@
 # Changelog
 
+## 58.0.29
+
+### Patch Changes
+
+- Fix `inlineRequires` not deferring default and namespace imports when live bindings are enabled. ([#55806](https://github.com/expo/expo/pull/55806) by [@kitten](https://github.com/kitten))
+- Handle `export { loader }`, `export { getData as loader }`, and `export { loader } from './file'` in Expo Router routes. Keep the exported helpers that a loader uses in loader bundles. ([#55275](https://github.com/expo/expo/pull/55275) by [@hassankhan](https://github.com/hassankhan))
+- Updated dependencies.
+  - @expo/config@58.0.14
+
 ## 58.0.28
 
 ### Patch Changes
